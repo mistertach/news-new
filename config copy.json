@@ -1,0 +1,355 @@
+{
+    "category_order": [
+        "Financial results",
+        "Market & policy",
+        "M&A",
+        "Operations",
+        "Technology",
+        "Sustainability & CSR",
+        "Regulatory & legal",
+        "People & leadership",
+        "Brand & reputation",
+        "Events & awards",
+        "Other"
+    ],
+    "company_search_params": {
+        "companies": [
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "ADNOC",
+                "ticker": "ADX: ADNOCDIST"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "ExxonMobil",
+                "ticker": "NYSE: XOM"
+            },
+            {
+                "exclusion_terms": "-seashell -egg -beach -shellfish -recipe -terminal",
+                "inclusion_terms": "",
+                "name": "Shell plc",
+                "ticker": "NYSE: SHEL"
+            },
+            {
+                "exclusion_terms": "-blood -pressure -measurement -monitor -systolic -diastolic -mmHg",
+                "inclusion_terms": "",
+                "name": "BP",
+                "ticker": "NYSE: BP"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Chevron",
+                "ticker": "NYSE: CVX"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "ConocoPhillips",
+                "ticker": "NYSE: COP"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Lukoil",
+                "ticker": "MOEX: LKOH"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Valero Energy",
+                "ticker": "NYSE: VLO"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Marathon Oil",
+                "ticker": "NYSE: MRO"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Devon Energy",
+                "ticker": "NYSE: DVN"
+            },
+            {
+                "exclusion_terms": "-electronic -entertainment",
+                "inclusion_terms": "oil gas energy",
+                "name": "ENI",
+                "ticker": "NYSE: E"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Suncor Energy",
+                "ticker": "NYSE:SU"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Repsol",
+                "ticker": "BME:REP"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Petronas",
+                "ticker": "KLSE:PETGAS"
+            },
+            {
+                "exclusion_terms": "-server -httpd -software",
+                "inclusion_terms": "",
+                "name": "Apache Corporation",
+                "ticker": "NASDAQ:APA"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Phillips 66",
+                "ticker": "NYSE: PSX"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "HollyFrontier",
+                "ticker": "NYSE: DINO"
+            },
+            {
+                "exclusion_terms": "",
+                "inclusion_terms": "",
+                "name": "Rosneft",
+                "ticker": "MOEX: ROSN"
+            }
+        ]
+    },
+    "companies": [
+        "ADNOC",
+        "ExxonMobil",
+        "Shell plc",
+        "BP",
+        "Chevron",
+        "ConocoPhillips",
+        "Lukoil",
+        "Valero Energy",
+        "Marathon Oil",
+        "Devon Energy",
+        "ENI",
+        "Suncor Energy",
+        "Repsol",
+        "Petronas",
+        "Apache Corporation",
+        "Phillips 66",
+        "HollyFrontier",
+        "Rosneft"
+    ],
+    "gemini_model": "gemini-1.5-flash",
+    "subcategories": {
+        "Financial results": {
+            "Dividends & returns": [
+                "buyback", "buyback program", "capital return", "cash distribution", "dividend", "dividend yield", "payout", "shareholder return"
+            ],
+            "Financial results": [
+                "financial outlook", "financial stability", "losses", "net loss", "profit/loss", "quarterly", "rating agency"
+            ],
+            "Forecasts & guidance": [
+                "analyst estimate", "analyst forecast", "earnings outlook", "forecast", "guidance", "outlook", "projection"
+            ],
+            "Half-year results": [
+                "h1", "h1 results", "half-year earnings", "half-year report", "interim report", "interim results"
+            ],
+            "Leadership commentary": [
+                "commentary", "executive remarks", "financial commentary", "remarks", "statement"
+            ],
+            "Other": [
+                "bond market", "debt financing", "islamic finance"
+            ],
+            "Profit growth": [
+                "beats", "cash flow", "earnings", "earnings growth", "financial performance", "margin", "net income", "net profit", "profit"
+            ],
+            "Quarterly earnings": [
+                "earnings call", "earnings release", "earnings report", "financial quarter", "financial results", "q1", "q2", "q3", "q4", "quarterly report"
+            ],
+            "Revenue trends": [
+                "revenue decline", "sales", "top line"                
+            ]
+        },
+        "Market & policy": {
+            "Forecasts & guidance": [
+                "consumption forecast", "energy demand projection", "energy outlook", "export forecast", "industry outlook", "market forecast"
+            ],
+            "Geopolitics / trade / sanctions": [
+                "bilateral ties", "diplomacy", "energy sanctions", "geopolitical tensions", "international sanctions", "regional conflict"
+            ],
+            "Macroeconomic energy policy": [
+                "energy strategy", "government policy"
+            ],
+            "Market commentary": [
+                "analyst opinion", "demand outlook", "economic outlook", "oil price", "price movement", "price trend", "supply outlook"
+            ],
+            "OPEC/OPEC+ policy": [
+                "oil output policy", "oil quota", "opec+", "opec+ output", "opec+ policy", "opec+ production", "opec+ quota"
+            ],
+            "Other": [
+                "investment pause"
+            ]
+        },
+        "M&A": {
+            "Acquisitions & takeovers": [
+                "acquisition", "acquisition agreement", "acquisition bid", "acquisition deal", "asset sale", "bid", "buyout", "deal", "takeover"
+            ],
+            "Divestments & spin-offs": [
+                "divestment", "spin-off", "split-off", "withdrawal"
+            ],
+            "Joint ventures": [
+                "co-development", "consortium", "jv", "strategic alliance", "strategic alliances", "strategic collaborations"
+            ],
+            "M&A": [
+                "investment delay", "investment freeze", "suspension"
+            ],
+            "Mergers": [
+                "combination", "combine", "consolidation", "fusion", "merger interest", "merges", "merging"
+            ],
+            "Stake purchases/sales": [
+                "acquire", "buying stake", "decrease stake", "increase stake", "sell stake", "stake", "stake acquisition", "stake purchase"
+            ]
+        },
+        "Operations": {
+            "Contracts & partnerships": [
+                "agreement", "award", "collaboration", "contract", "cooperation", "deal", "partnership", "service agreement"
+            ],
+            "Drilling & upstream": [
+                "drilling", "exploration", "extraction", "offshore drilling", "oil & gas exploration", "oil discovery", "oilfield development", "upstream"
+            ],
+            "LNG & supply contracts": [
+                "cargo", "gas agreement", "gas contracts", "gas supply", "import", "lng sales", "supply agreement", "supply contracts"
+            ],
+            "Logistics & services": [
+                "bunkering", "fleet management", "fuel supply", "logistics", "shipping", "supply chain", "terminal", "transportation"
+            ],
+            "Operations": [
+                "business continuity", "operations", "operational plans", "restart", "return to operation", "rig activity", "well operations"
+            ],
+            "Operations disruption/delays": [
+                "accident", "delay", "disruption", "downtime", "force majeure", "halt", "outage", "shutdown"
+            ],
+            "Project execution & expansion": [
+                "capacity", "capacity expansion", "commissioning", "construction", "development", "expansion", "facility", "project"
+            ]
+        },
+        "Technology": {
+            "AI & analytics": [
+                "ai", "analytics", "artificial intelligence", "big data", "machine learning", "predictive analytics"
+            ],
+            "Cybersecurity": [
+                "cyber incident", "cyber threat", "cybersecurity"
+            ],
+            "Industrial automation & control": [
+                "3d printing", "additive manufacturing", "drone", "robot", "scada"
+            ],
+            "Software, cloud & platforms": [
+                "cloud computing", "cloud platform", "cloud services", "digital platform", "saas"
+            ],
+            "Tech partnerships & strategy": [
+                "digital innovation", "incubator", "joint development", "startup support", "tech innovation", "technology partnership"
+            ],
+            "Technology": [
+                "advanced materials", "digital initiatives", "digital strategy", "innovative tech", "nanotechnology"
+            ]
+        },
+        "Sustainability & CSR": {
+            "CSR: Donations & community": [
+                "campaign", "charitable contribution", "charity", "community", "corporate social responsibility", "social impact"
+            ],
+            "Carbon capture & storage": [
+                "carbon capture", "carbon removal", "carbon sequestration", "carbon storage", "ccs", "direct air capture"
+            ],
+            "ESG & reporting": [
+                "climate report", "climate risk", "csr report", "sustainability disclosure", "sustainability report", "sustainability reporting"
+            ],
+            "Emissions reduction": [
+                "carbon emissions", "carbon footprint", "carbon intensity", "carbon neutrality", "climate goals", "decarbonization", "emissions", "net zero"
+            ],
+            "Renewables integration": [
+                "biofuels", "clean energy", "energy transition", "green hydrogen", "hydrogen", "renewable", "renewable energy", "solar", "wind"
+            ],
+            "Sustainability & CSR": [
+                "energy access", "environmental impact", "environmental restoration", "sustainable development"
+            ]
+        },
+        "Regulatory & legal": {
+            "Compliance & reporting / Licences": [
+                "audit compliance", "audit rules", "form 20-f", "regulatory update"
+            ],
+            "Court cases & litigation": [
+                "arbitration", "claim", "climate litigation", "court case", "court ruling", "legal action", "legal dispute", "lawsuit"
+            ],
+            "Fines & penalties": [
+                "enforcement", "enforcement action", "fine", "legal penalty", "regulatory fine"
+            ],
+            "Investigations & probes": [
+                "antitrust", "antitrust investigation", "corruption", "fraud", "investigation", "legal probe", "probe", "regulatory investigation"
+            ],
+            "Regulatory & legal": [
+                "antitrust approval", "compliance", "legal compliance", "permit", "regulatory approval", "regulatory change", "regulatory filing"
+            ]
+        },
+        "People & leadership": {
+            "Appointments & promotions": [
+                "ceo appointment", "chairman appointment", "executive appointment", "leadership appointment", "management appointment", "promoted"
+            ],
+            "Board & governance changes": [
+                "board appointment", "director", "director appointment", "governance", "governance change"
+            ],
+            "Leadership commentary": [
+                "ceo speech", "chief executive", "executive comments", "leadership insights", "management update"
+            ],
+            "People & leadership": [
+                "executive departures", "leadership changes", "management turnover", "manager"
+            ],
+            "Resignations & retirements": [
+                "departure", "executive departure", "management shuffle", "retirement", "retirement announcement"
+            ]
+        },
+        "Brand & reputation": {
+            "Brand & reputation": [
+                "reputation management"
+            ],
+            "Brand rankings": [
+                "brand ranking", "brand reputation", "brand valuation", "brand value"
+            ],
+            "Media & PR": [
+                "media coverage", "media reports", "press release", "public relations", "public statement"
+            ],
+            "Sponsorships & partnerships": [
+                "official sponsor", "official trading partner"
+            ]
+        },
+        "Events & awards": {
+            "Awards & recognition": [
+                "ceremony", "honor", "prize", "recognition", "trophy"
+            ],
+            "Company events & roadshows": [
+                "annual general meeting", "investor day", "investor event", "shareholder meeting"
+            ],
+            "Conferences & summits": [
+                "energy conference", "energy summit", "inauguration", "industry conference", "technical seminar"
+            ],
+            "Events & awards": [
+                "company event", "gathering", "grand prix", "reunion"
+            ]
+        },
+        "Other": {
+            "Brand & reputation": [
+                "brand change", "brand update", "company name change", "rebranding"
+            ],
+            "Other": [
+                "other"
+            ],
+            "Research Analyst Weekly Ratings Updates": [
+                "analyst report", "ratings"
+            ]
+        }
+    }
+}

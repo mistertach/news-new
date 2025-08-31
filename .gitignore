@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Cache files
+resolved_urls_cache.json
+cookies.txt
+*.cache
+
+# Temporary files
+link.txt
+link2.txt
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Mac OS
+.DS_Store
+
+# Frontend
+frontend/node_modules/
+frontend/.vite/
+frontend/dist/
+frontend/build/
+
+# Editor directories and files
+.idea/
+.vscode/
+*.swp
+*.swo
